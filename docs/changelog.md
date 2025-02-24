@@ -3,3 +3,4 @@
 - 2025-01-16: chore: scaffold insurance claims lakehouse repo
 - 2025-01-22: feat(data): add messy policies claims and payments samples
 - 2025-02-03: docs: add data dictionary for source extracts
+- 2025-02-24: feat(common): add logging s3 watermark and pii helpers
