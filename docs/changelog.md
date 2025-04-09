@@ -4,3 +4,4 @@
 - 2025-01-22: feat(data): add messy policies claims and payments samples
 - 2025-02-03: docs: add data dictionary for source extracts
 - 2025-02-24: feat(common): add logging s3 watermark and pii helpers
+- 2025-04-09: feat(ingest): land multi-source raw files with watermarks
