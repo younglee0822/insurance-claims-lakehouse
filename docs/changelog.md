@@ -6,3 +6,4 @@
 - 2025-02-24: feat(common): add logging s3 watermark and pii helpers
 - 2025-04-09: feat(ingest): land multi-source raw files with watermarks
 - 2025-04-21: feat(spark): curate claims with schema enforcement and rejects
+- 2025-05-15: feat(spark): mask pii and partition curated parquet by day
