@@ -7,3 +7,4 @@
 - 2025-04-09: feat(ingest): land multi-source raw files with watermarks
 - 2025-04-21: feat(spark): curate claims with schema enforcement and rejects
 - 2025-05-15: feat(spark): mask pii and partition curated parquet by day
+- 2025-05-26: feat(dq): emit quality report with null and duplicate metrics
