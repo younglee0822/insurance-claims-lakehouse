@@ -9,3 +9,4 @@
 - 2025-05-15: feat(spark): mask pii and partition curated parquet by day
 - 2025-05-26: feat(dq): emit quality report with null and duplicate metrics
 - 2025-05-27: feat(glue): add glue etl script for aws job runs
+- 2025-06-17: feat(catalog): register curated tables in glue catalog stub
