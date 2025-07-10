@@ -10,3 +10,4 @@
 - 2025-05-26: feat(dq): emit quality report with null and duplicate metrics
 - 2025-05-27: feat(glue): add glue etl script for aws job runs
 - 2025-06-17: feat(catalog): register curated tables in glue catalog stub
+- 2025-07-10: feat(lambda): add orchestrator for schedule and s3 triggers
