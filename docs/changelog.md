@@ -13,3 +13,4 @@
 - 2025-07-10: feat(lambda): add orchestrator for schedule and s3 triggers
 - 2025-07-15: feat(infra): terraform s3 glue lambda and eventbridge
 - 2025-08-26: feat(sql): add athena and snowflake business queries
+- 2025-09-12: chore: add localstack compose and pipeline config

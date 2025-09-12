@@ -1,0 +1,49 @@
+services:
+  localstack:
+    image: localstack/localstack:3.6
+    container_name: icl-localstack
+    ports:
+      - "4566:4566"
+    environment:
+      SERVICES: s3,glue,lambda,events
+      DEBUG: "0"
+      AWS_DEFAULT_REGION: us-east-1
+    volumes:
+      - localstack_data:/var/lib/localstack
+
+  postgres:
+    image: public.ecr.aws/docker/library/postgres:16-alpine
+    container_name: icl-postgres
+    environment:
+      POSTGRES_USER: insurance
+      POSTGRES_PASSWORD: insurance
+      POSTGRES_DB: insurance
+    ports:
+      - "5434:5432"
+    volumes:
+      - ./infra/sql/init_payments.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U insurance -d insurance"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  spark-runner:
+    image: apache/spark:3.5.1
+    container_name: icl-spark
+    user: root
+    working_dir: /opt/lakehouse
+    profiles: ["spark"]
+    environment:
+      SPARK_MASTER: local[*]
+      PYTHONPATH: /opt/lakehouse/src
+      RAW_DIR: /opt/lakehouse/data/raw
+      CURATED_DIR: /opt/lakehouse/data/curated
+      REJECT_DIR: /opt/lakehouse/data/reject
+      REPORT_DIR: /opt/lakehouse/data/reports
+    volumes:
+      - ./:/opt/lakehouse
+    entrypoint: ["bash", "-c", "tail -f /dev/null"]
+
+volumes:
+  localstack_data:
