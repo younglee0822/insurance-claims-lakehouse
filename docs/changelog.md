@@ -15,3 +15,4 @@
 - 2025-08-26: feat(sql): add athena and snowflake business queries
 - 2025-09-12: chore: add localstack compose and pipeline config
 - 2025-09-18: chore: add local run scripts
+- 2025-09-29: docs: write architecture readme and portfolio notes
