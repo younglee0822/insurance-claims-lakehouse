@@ -16,3 +16,4 @@
 - 2025-09-12: chore: add localstack compose and pipeline config
 - 2025-09-18: chore: add local run scripts
 - 2025-09-29: docs: write architecture readme and portfolio notes
+- 2025-10-13: refactor(spark): strengthen referential reject for orphan policies
