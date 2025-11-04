@@ -18,3 +18,4 @@
 - 2025-09-29: docs: write architecture readme and portfolio notes
 - 2025-10-13: refactor(spark): strengthen referential reject for orphan policies
 - 2025-10-17: feat(ingest): support optional s3 upload of raw lands
+- 2025-11-04: docs: document loss ratio and claim-by-state examples
