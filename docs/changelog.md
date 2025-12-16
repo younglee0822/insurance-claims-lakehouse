@@ -19,3 +19,4 @@
 - 2025-10-13: refactor(spark): strengthen referential reject for orphan policies
 - 2025-10-17: feat(ingest): support optional s3 upload of raw lands
 - 2025-11-04: docs: document loss ratio and claim-by-state examples
+- 2025-12-16: chore: pin pyspark and boto3 dependencies
