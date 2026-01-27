@@ -21,3 +21,4 @@
 - 2025-11-04: docs: document loss ratio and claim-by-state examples
 - 2025-12-16: chore: pin pyspark and boto3 dependencies
 - 2026-01-23: chore: record raw landing milestone
+- 2026-01-27: docs: clarify reject zone purpose
