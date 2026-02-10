@@ -22,3 +22,4 @@
 - 2025-12-16: chore: pin pyspark and boto3 dependencies
 - 2026-01-23: chore: record raw landing milestone
 - 2026-01-27: docs: clarify reject zone purpose
+- 2026-02-10: chore: note watermark file convention
