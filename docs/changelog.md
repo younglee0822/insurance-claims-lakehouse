@@ -23,3 +23,4 @@
 - 2026-01-23: chore: record raw landing milestone
 - 2026-01-27: docs: clarify reject zone purpose
 - 2026-02-10: chore: note watermark file convention
+- 2026-03-04: docs: expand pii masking behavior
