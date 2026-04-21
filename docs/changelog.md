@@ -25,3 +25,4 @@
 - 2026-02-10: chore: note watermark file convention
 - 2026-03-04: docs: expand pii masking behavior
 - 2026-03-11: chore: record curated partition rollout
+- 2026-04-21: docs: mention late-arriving claims handling
