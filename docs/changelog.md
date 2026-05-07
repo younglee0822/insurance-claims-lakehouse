@@ -27,3 +27,4 @@
 - 2026-03-11: chore: record curated partition rollout
 - 2026-04-21: docs: mention late-arriving claims handling
 - 2026-04-22: chore: stabilize terraform resource names
+- 2026-05-07: docs: polish architecture ascii diagram
