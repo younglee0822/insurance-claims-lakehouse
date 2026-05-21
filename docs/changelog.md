@@ -28,3 +28,4 @@
 - 2026-04-21: docs: mention late-arriving claims handling
 - 2026-04-22: chore: stabilize terraform resource names
 - 2026-05-07: docs: polish architecture ascii diagram
+- 2026-05-21: chore: note eventbridge nightly schedule
