@@ -30,3 +30,4 @@
 - 2026-05-07: docs: polish architecture ascii diagram
 - 2026-05-21: chore: note eventbridge nightly schedule
 - 2026-05-25: docs: add localstack quick start notes
+- 2026-05-29: chore: capture glue job worker sizing
