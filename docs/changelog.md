@@ -31,3 +31,4 @@
 - 2026-05-21: chore: note eventbridge nightly schedule
 - 2026-05-25: docs: add localstack quick start notes
 - 2026-05-29: chore: capture glue job worker sizing
+- 2026-06-04: docs: tighten data dictionary wording
