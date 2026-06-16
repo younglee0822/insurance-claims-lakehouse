@@ -34,3 +34,4 @@
 - 2026-06-04: docs: tighten data dictionary wording
 - 2026-06-12: chore: record catalog registration stub
 - 2026-06-15: docs: highlight cost-aware partitioning
+- 2026-06-16: chore: keep scripts executable
