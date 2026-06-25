@@ -35,3 +35,4 @@
 - 2026-06-12: chore: record catalog registration stub
 - 2026-06-15: docs: highlight cost-aware partitioning
 - 2026-06-16: chore: keep scripts executable
+- 2026-06-25: docs: final lakehouse portfolio polish
