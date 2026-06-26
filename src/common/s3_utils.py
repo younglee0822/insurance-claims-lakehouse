@@ -4,12 +4,11 @@ from __future__ import annotations
 
 import os
 from pathlib import Path
-from typing import Iterable
-
-import boto3
 
 
 def s3_client():
+    import boto3
+
     endpoint = os.getenv("AWS_ENDPOINT_URL") or os.getenv("LOCALSTACK_ENDPOINT")
     kwargs = {
         "region_name": os.getenv("AWS_DEFAULT_REGION", "us-east-1"),

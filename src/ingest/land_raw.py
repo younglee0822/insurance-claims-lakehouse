@@ -15,7 +15,6 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 
 from common.logging_utils import get_logger  # noqa: E402
-from common.s3_utils import ensure_bucket, upload_file  # noqa: E402
 from common.watermark import get_watermark, set_watermark  # noqa: E402
 
 
@@ -69,6 +68,8 @@ def main() -> int:
         set_watermark(source_name, run_id)
 
     if args.upload_s3:
+        from common.s3_utils import ensure_bucket, upload_file
+
         ensure_bucket(args.bucket)
         for source_name, dest in landed:
             key = f"raw/{source_name}/year={datetime.now(timezone.utc):%Y}/month={datetime.now(timezone.utc):%m}/day={datetime.now(timezone.utc):%d}/{dest.name}"
